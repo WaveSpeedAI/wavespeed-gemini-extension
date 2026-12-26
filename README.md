@@ -25,13 +25,13 @@ qwen extensions install WaveSpeedAI/wavespeed-gemini-extension
 ## What the agent can do with it
 
 ```bash
-# text → image (default model: Seedream 5 Pro)
+# text → image (default model: Seedream 5.5)
 wavespeed generate image "a cyberpunk skyline at golden hour" --json
 
 # edit a local image (uploaded automatically via @path)
 wavespeed edit image "replace the background with a sunlit kitchen" --image @./input.jpg --json
 
-# image → video (default model: Seedance 2.5); price it first, nothing is submitted
+# image → video (default model: HappyWan); price it first, nothing is submitted
 wavespeed generate video "subtle parallax" --first-frame @./hero.jpg --estimate --json
 
 # any other model on the platform
